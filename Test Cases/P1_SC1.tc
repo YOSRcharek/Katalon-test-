@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>P1_SC1</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>69def3a5-a4c2-41dd-a13e-0d3b0abf81e6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>440a5426-8e99-437c-8999-818dd25b99b4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>69d4cedc-c00d-4292-b86d-ffe264345b00</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>0</defaultValue>
+      <description></description>
+      <id>440a5426-8e99-437c-8999-818dd25b99b4</id>
+      <masked>false</masked>
+      <name>startTime</name>
+   </variable>
+   <variable>
+      <defaultValue>0</defaultValue>
+      <description></description>
+      <id>69d4cedc-c00d-4292-b86d-ffe264345b00</id>
+      <masked>false</masked>
+      <name>endTime</name>
+   </variable>
+</TestCaseEntity>
